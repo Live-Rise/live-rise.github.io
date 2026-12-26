@@ -3,6 +3,12 @@
     "appid": 4142580,
     "newsitems": [
       {
+        "title": "Семпай, с Рождеством!!~",
+        "url": "https://store.steampowered.com/news/app/4142580/view/435323919973485202",
+        "date": 1798192689,
+        "image": "https://clan.fastly.steamstatic.com/images/45858295/127562223bc3301ab6e8cc6def4bae706ad69c43.png"
+      },
+      {
         "title": "Новый трек｜",
         "url": "https://store.steampowered.com/news/app/4142580/view/713415392836452993",
         "date": 1792069592,
@@ -31,12 +37,6 @@
         "url": "https://store.steampowered.com/news/app/4142580/view/702149418116188344",
         "date": 1785848528,
         "image": "https://clan.fastly.steamstatic.com/images/45858295/4cba631b9437097472f8c0ea7e471ce92287b389.png"
-      },
-      {
-        "title": "Teaser｜Community Beatmaps Pack",
-        "url": "https://store.steampowered.com/news/app/4142580/view/714533682400988073",
-        "date": 1785223661,
-        "image": "https://clan.fastly.steamstatic.com/images/45858295/e8a9d81b9bdb0168e3414c0a78c99a83262cf4f4.png"
       }
     ]
   }
