@@ -3,6 +3,12 @@
     "appid": 4142580,
     "newsitems": [
       {
+        "title": "更新｜Live Rise!! v1.2",
+        "url": "https://store.steampowered.com/news/app/4142580/view/435323919973485208",
+        "date": 1798840466,
+        "image": "https://clan.fastly.steamstatic.com/images/45858295/ef3ca5fa6f77200373f66f5f0f8681156e99c24d.png"
+      },
+      {
         "title": "前輩，聖誕快樂!!~",
         "url": "https://store.steampowered.com/news/app/4142580/view/435323919973485202",
         "date": 1798192689,
@@ -31,12 +37,6 @@
         "url": "https://store.steampowered.com/news/app/4142580/view/671752023818895398",
         "date": 1787133673,
         "image": "https://clan.fastly.steamstatic.com/images/45858295/f57b3949771f1a0e2e1d2c2c8926638554e58fd7.png"
-      },
-      {
-        "title": "新曲｜FADES",
-        "url": "https://store.steampowered.com/news/app/4142580/view/702149418116188344",
-        "date": 1785848528,
-        "image": "https://clan.fastly.steamstatic.com/images/45858295/4cba631b9437097472f8c0ea7e471ce92287b389.png"
       }
     ]
   }
